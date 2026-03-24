@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonu Bekpo'latova | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <canvas id="bg-canvas"></canvas>
+    <div class="cursor-dot" data-cursor></div>
+    <div class="cursor-outline" data-cursor></div>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">Bonu.</a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Asosiy</a>
+                <a href="#about" class="nav-link">Men haqimda</a>
+                <a href="#skills" class="nav-link">Ko'nikmalar</a>
+                <a href="#contact" class="nav-link">Aloqa</a>
+            </nav>
+            <button class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text reveal">
+                    <span class="subheading">O'quvchi & IT Ishqibozi</span>
+                    <h1 class="title">Bonu <br> <i>Bekpo'latova</i></h1>
+                    <p class="description">
+                        Salom! Men hozirda maktab o'quvchisiman va doimo yangi bilimlarni o'rganishga, 
+                        o'z ustimda ishlashga qiziqaman. Kelajakda IT va dasturlash yo'nalishida 
+                        katta yutuqlarga erishishni maqsad qilganman.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-dark">Bog'lanish</a>
+                        <a href="#about" class="btn btn-outline">Ko'proq bilish</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal">
+                    <div class="image-wrapper">
+                        <img src="img.png" alt="Bonu Bekpo'latova Portrait">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container border-top">
+                <div class="section-header reveal">
+                    <h2>01. Men Haqimda</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text reveal">
+                        <p class="lead-text">Texnologiyalar, dizayn va raqamli olamga bo'lgan qiziqishim meni shu yo'lga yetakladi.</p>
+                        <p>Bo'sh vaqtlarimda yangi narsalarni o'rganish, kitob o'qish va mantiqiy masalalar yechishni yaxshi ko'raman. Dasturlash olamida o'z fikrlarimni kod orqali hayotga tatbiq etish menga ilhom beradi.</p>
+                        <p>Maqsadim — kelajakda kuchli mutaxassis bo'lish, zamonaviy echimlar ustida ishlash va o'z loyihalarimni dunyoga yuz tuttirish.</p>
+                    </div>
+                    <div class="about-stats reveal">
+                        <div class="stat-item">
+                            <span class="stat-label">Ism</span>
+                            <span class="stat-value">Bonu Bekpo'latova</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Status</span>
+                            <span class="stat-value">Maktab O'quvchisi</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Manzil</span>
+                            <span class="stat-value">O'zbekiston</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-label">Qiziqishlar</span>
+                            <span class="stat-value">IT, Dizayn, Matematika</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container border-top">
+                <div class="section-header reveal">
+                    <h2>02. Ko'nikmalar</h2>
+                </div>
+                <div class="skills-grid">
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><i class="fas fa-book-open"></i></div>
+                        <h3>Tez O'rganish</h3>
+                        <p>Yangi ma'lumotlarni tez o'zlashtirish va amaliyotda qullash qobiliyati.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3>Kreativlik</h3>
+                        <p>Muammolarga nostandart yondashuv va o'ziga xos dizayn g'oyalar yaratish.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><i class="fas fa-users"></i></div>
+                        <h3>Jamoada Ishlash</h3>
+                        <p>Boshqalar bilan oson til topishish va umumiy loyihalarda faol qatnashish.</p>
+                    </div>
+                    <div class="skill-card reveal">
+                        <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
+                        <h3>IT va Dasturlash</h3>
+                        <p>Zamonaviy texnologiyalarga doimiy qiziqish va kompyuter savodxonligi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container border-top">
+                <div class="section-header reveal">
+                    <h2>03. Aloqa</h2>
+                </div>
+                <div class="contact-wrapper">
+                    <div class="contact-info reveal">
+                        <h3>Hamkorlikka <br>tayyormisiz?</h3>
+                        <p>Agar loyiha, g'oya yoki shunchaki suhbatlashish istagi bo'lsa, men bilan bog'lanishdan tortinmang.</p>
+                        
+                        <div class="social-links">
+                            <a href="#" class="social-icon">IN</a>
+                            <a href="#" class="social-icon">TG</a>
+                            <a href="#" class="social-icon">GH</a>
+                        </div>
+                    </div>
+                    <form class="contact-form reveal">
+                        <div class="form-group">
+                            <input type="text" placeholder="Ismingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email manzilingiz" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Xabaringiz..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-dark">Yuborish <i class="fas fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container border-top">
+            <div class="footer-content">
+                <p>&copy; 2026 Bonu Bekpo'latova. Barcha huquqlar himoyalangan.</p>
+                <a href="#home" class="scroll-top">Yuqoriga <i class="fas fa-arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
